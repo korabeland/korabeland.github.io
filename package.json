@@ -24,7 +24,7 @@
   },
   "homepage": "https://korabeland.github.io",
   "dependencies": {
-    "astro": "^5.17.3"
+    "astro": "^7.5.0"
   },
   "optionalDependencies": {
     "@rollup/rollup-darwin-arm64": "^4.60.2"
@@ -34,7 +34,8 @@
     "happy-dom": "^21.0.4",
     "js-yaml": "^4.1.1",
     "tsx": "^4.23.15",
+    "typescript": "5.9.3",
     "vitest": "^4.1.9",
-    "zod": "^3.25.76"
+    "zod": "^4.6.7"
   }
 }
