@@ -4,7 +4,7 @@ Portfolio site ("The Workshop") — a lean, **self-updating project hub**: a cur
 
 ## Tech Stack & Deployment
 
-- **Astro 5.x** — Static site generator, `.astro` component format, content-layer collections (`glob` loader)
+- **Astro** — Static site generator, `.astro` component format, content-layer collections (`glob` loader)
 - **TypeScript** — Strict mode
 - **Vitest** — Test runner (`npm test`). Astro content-collection/DOM logic is extracted into plain `src/lib/*.ts` modules so it's testable without the Astro runtime — see `src/lib/theme.ts`, `src/lib/projects.ts`, `src/lib/github-meta.ts` for the pattern.
 - **CSS Custom Properties** — Warm-terminal design system in `src/styles/global.css`

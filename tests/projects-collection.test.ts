@@ -1,6 +1,6 @@
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { z } from 'zod';
+import { z } from 'astro/zod';
 import { describe, expect, it } from 'vitest';
 import { readProjectFiles } from '../src/lib/project-files';
 import { sortLiveProjects } from '../src/lib/projects';
