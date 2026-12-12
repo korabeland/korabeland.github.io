@@ -27,7 +27,7 @@
     "astro": "^7.5.0"
   },
   "optionalDependencies": {
-    "@rollup/rollup-darwin-arm64": "^4.60.2"
+    "@rollup/rollup-darwin-arm64": "^4.70.1"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
