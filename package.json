@@ -26,9 +26,6 @@
   "dependencies": {
     "astro": "^7.5.0"
   },
-  "optionalDependencies": {
-    "@rollup/rollup-darwin-arm64": "^4.60.2"
-  },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
     "happy-dom": "^21.0.4",
