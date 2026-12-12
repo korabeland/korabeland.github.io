@@ -17,7 +17,7 @@ Merging the PR publishes it; see `CLAUDE.md`'s "Watchdog" section for the full f
 
 ## Site Architecture
 
-- Astro 5, static output, single page (`src/pages/index.astro`)
+- Astro 7, static output, single page (`src/pages/index.astro`)
 - Projects are a content collection (`src/content/projects/`), not hand-authored markup —
   one file per repo, schema-validated
 - `DESIGN.md` is the design-system source of truth ("warm terminal": dark-default, amber
