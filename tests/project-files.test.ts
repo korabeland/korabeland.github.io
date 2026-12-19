@@ -35,9 +35,12 @@ describe('parseFrontmatter', () => {
 
 describe('readProjectFiles', () => {
   it('returns [] when the directory does not exist', () => {
-    const missingDir = path.join(mkdtempSync(path.join(tmpdir(), 'pf-test-')), 'no-such-dir');
-
-    expect(readProjectFiles(missingDir)).toEqual([]);
+    const dir = mkdtempSync(path.join(tmpdir(), 'pf-test-'));
+    try {
+      expect(readProjectFiles(path.join(dir, 'no-such-dir'))).toEqual([]);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 
   it('reads every .md file and skips non-.md files', () => {
