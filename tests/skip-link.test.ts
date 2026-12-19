@@ -1,17 +1,21 @@
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+// @vitest-environment node
+import { experimental_AstroContainer as AstroContainer } from 'astro/container';
+import { Window } from 'happy-dom';
 import { describe, expect, it } from 'vitest';
-
-const source = readFileSync(resolve(__dirname, '../src/components/SkipLink.astro'), 'utf-8');
+import SkipLink from '../src/components/SkipLink.astro';
 
 describe('SkipLink', () => {
-  it('renders an anchor with href="#main" and skip-to-content text', () => {
-    expect(source).toContain('href="#main"');
-    expect(source).toMatch(/Skip to main content/);
-  });
+  it('renders a keyboard-focusable link to main content with a descriptive name', async () => {
+    const container = await AstroContainer.create();
+    const html = await container.renderToString(SkipLink);
+    const document = new Window().document;
+    document.body.innerHTML = html;
+    const link = document.querySelector('a');
 
-  it('renders an anchor element with the skip-link class', () => {
-    expect(source).toContain('<a');
-    expect(source).toContain('class="skip-link"');
+    expect(link).not.toBeNull();
+    expect(link?.getAttribute('href')).toBe('#main');
+    expect(link?.textContent?.trim()).toBe('Skip to main content');
+    expect(link?.tabIndex).toBe(0);
+    expect(link?.getAttribute('aria-hidden')).not.toBe('true');
   });
 });
