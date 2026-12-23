@@ -1,7 +1,7 @@
 {
   "name": "portfolio-site",
   "version": "1.0.0",
-  "description": "Korab Eland's portfolio site — korabeland.github.io",
+  "description": "Korab Eland's portfolio site \u2014 korabeland.github.io",
   "type": "module",
   "scripts": {
     "predev": "tsx scripts/enrich-projects.ts",
@@ -33,5 +33,8 @@
     "tsx": "^4.23.16",
     "typescript": "5.9.3",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
