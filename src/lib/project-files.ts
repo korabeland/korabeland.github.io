@@ -7,7 +7,7 @@
 
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import yaml from 'js-yaml';
+import { load } from 'js-yaml';
 
 export interface ProjectFrontmatter {
   [key: string]: unknown;
@@ -25,7 +25,9 @@ export function parseFrontmatter(raw: string): { data: ProjectFrontmatter; body:
     throw new Error('No frontmatter block found');
   }
   const [, frontmatterYaml, body] = match;
-  return { data: (yaml.load(frontmatterYaml) as ProjectFrontmatter) ?? {}, body };
+  // js-yaml 5 throws on an empty document instead of returning nothing, so a blank block is handled before parsing.
+  const parsed = frontmatterYaml.trim() === '' ? undefined : load(frontmatterYaml);
+  return { data: (parsed as ProjectFrontmatter | undefined) ?? {}, body };
 }
 
 /** Reads and parses every project card (*.md) file in a directory. Returns [] if the directory doesn't exist. */
