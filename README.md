@@ -1,5 +1,7 @@
 # Korab Eland | Project Hub
 
+**Retired.** This site now redirects to [korabeland.com/lab](https://korabeland.com/lab). The notes below describe the old hub.
+
 Live site: `https://korabeland.github.io`
 
 A curated, self-updating index of what I actually build — a numbered list of public GitHub

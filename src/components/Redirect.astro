@@ -1,0 +1,18 @@
+---
+// GitHub Pages cannot send an HTTP redirect, so an instant meta refresh stands
+// in for one. 404.astro needs it too: that is what catches old addresses.
+const destination = 'https://korabeland.com/lab';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="refresh" content={`0; url=${destination}`} />
+    <link rel="canonical" href={destination} />
+    <title>Moved to korabeland.com/lab</title>
+  </head>
+  <body>
+    <p>This site has moved to <a href={destination}>korabeland.com/lab</a>.</p>
+  </body>
+</html>
