@@ -1,5 +1,7 @@
 # CLAUDE.md — Portfolio Site (korabeland.github.io)
 
+**Retired:** this site now only redirects to https://korabeland.com/lab, so the hub, watchdog and design notes below are history.
+
 Portfolio site ("The Workshop") — a lean, **self-updating project hub**: a curated, numbered index of Korab's public GitHub repos, each linking straight out to the repo. No on-site case studies — depth lives in repo READMEs. A scheduled watchdog keeps the hub current as new repos go public; see "Watchdog" below.
 
 ## Tech Stack & Deployment
